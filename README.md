@@ -20,7 +20,9 @@ Take the same way home every night and Sunny might learn the route. When you fin
 
 ## First time playing?
 
-Start a Survival world and play with headphones. The defaults are **Nightmare** and **Fast**. Immersive is on, and the starter kit is off. Hints are set to Never.
+Only the host sees the pace menu the first time they join a new world. Choose **Slow Burn** (150 minutes) or **Fast** (40 minutes) for everyone. These are targets for active play. Esc picks Slow Burn. Dedicated servers start on Slow Burn without a prompt.
+
+New worlds start on **Nightmare** with the starter kit off. Existing worlds keep their pace and difficulty. The first time you load an older save, Sunny turns on Immersive and sets hints to Never. You can change these settings later.
 
 - `/sunny:settings` lets you adjust difficulty, pacing, flashes and camera shake.
 - `/sunny:kit` gives you the optional starter gear once.
