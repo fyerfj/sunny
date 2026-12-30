@@ -20,7 +20,7 @@ Take the same way home every night and Sunny might learn the route. When you fin
 
 ## First time playing?
 
-Start a Survival world and play with headphones. The defaults are **Nightmare** and **Fast**, with the starter kit off.
+Start a Survival world and play with headphones. The defaults are **Nightmare** and **Fast**. Immersive is on, and the starter kit is off. Hints are set to Never.
 
 - `/sunny:settings` lets you adjust difficulty, pacing, flashes and camera shake.
 - `/sunny:kit` gives you the optional starter gear once.
